@@ -11,7 +11,7 @@ For an existing PR, read its base branch and head SHA with `gh pr view "$pr_url"
 
 Review from `git merge-base HEAD "$target_ref"` through the working tree, where `target_ref` is the fetched target or local base. Include new files in scope. If unrelated dirty changes cannot be separated, ask which ones belong. Record the base and the snapshot sent each round. For a delivery review, commit the scoped changes before sending the snapshot so a pass identifies an exact head SHA.
 
-Each round is a new review. While that round is running, leave the diff alone. If the review errors or comes back empty, that is not a `pass`. Tell Sol the goal in one or two sentences, to skip formatting notes, and not to start other reviewers. Ask for this reply:
+Each round is a new review. While that round is running, leave the diff alone. If the review errors or comes back empty, that is not a `pass`. Tell Sol the goal in one or two sentences, to skip formatting notes, and not to start other reviewers. For code reviews, include the relevant questions from [SOLID principles](../solid-principles/SKILL.md) in the brief and ask which caller or change path each finding affects. Ask for this reply:
 
 ```text
 Decision: pass

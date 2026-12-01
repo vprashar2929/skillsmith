@@ -9,7 +9,7 @@ Ask three read-only models to review the same change, in parallel, through the h
 
 Before the first round, answer review comments you already know are valid. When the user is replacing the current approach, leave the code that is about to be removed alone.
 
-Send the same diff and goal you would send for `ask-sol`. Ask each reviewer for a score out of 10 and whether any finding still prevents approval. While a reviewer is still running, follow the waiting rule in `ask-sol`.
+Send the same diff and goal you would send for `ask-sol`. For code reviews, give every member the same relevant [SOLID questions](../solid-principles/SKILL.md) and ask for evidence from the changed code and its callers. Ask each reviewer for a score out of 10 and whether any finding still prevents approval. While a reviewer is still running, follow the waiting rule in `ask-sol`.
 
 Change the code only where two or more reviews describe the same verified defect. Give the updated diff to the council after a fix. Stop after three rounds, when the council agrees, or when no shared defect is left to fix. Report the outcome for the final diff:
 

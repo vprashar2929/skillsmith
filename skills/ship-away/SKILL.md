@@ -9,7 +9,7 @@ The user is leaving. Take the request through a merged pull request.
 
 For an existing task PR, check GitHub's `isInMergeQueue` and `autoMergeRequest` before changing its branch. While verification is pending, dequeue any existing entry with `dequeuePullRequest` using the PR node ID, then disable active auto-merge. Read both fields again. If the PR already landed, report what happened. If you cannot keep it open through verification, report the blocker before pushing.
 
-1. Identify the existing PR's base or the intended target of a new PR. Use a task branch, make the smallest change that does what the user asked, and commit the scoped work. Rebase onto the freshly fetched target before testing and review.
+1. Identify the existing PR's base or the intended target of a new PR. Use a task branch. For code changes, apply [SOLID principles](../solid-principles/SKILL.md) to the design as you implement the request. Commit the smallest scoped change and rebase onto the freshly fetched target before testing and review.
 2. Run the checks this repository already uses for that area. When the repository has tests for this area, add one test that fails without the fix. When the change is visible in the app, run the app, look at that behavior, and keep a screenshot when the screen is the proof.
 3. For anything beyond a docs or chore typo, run `ask-sol` against the same target. Proceed only with a `pass` on the exact commit going to the PR and checks covering that commit. If the loop ends without a pass, report the blocker. Save the verified head SHA as `verified_sha` along with the target. For the typo exception, record why it applies and the SHA you checked.
 4. Open or update the pull request with `open-pr` against that target.
