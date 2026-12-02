@@ -1,6 +1,9 @@
 ---
 name: watch-checks
 description: Trigger this if the user says "watch checks".
+metadata:
+  maintainer: "Vibhu Prashar"
+  source: "https://github.com/vprashar2929/skillsmith"
 ---
 
 # Watch checks

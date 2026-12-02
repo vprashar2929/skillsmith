@@ -1,6 +1,9 @@
 ---
 name: council
 description: Trigger this if the user says "council".
+metadata:
+  maintainer: "Vibhu Prashar"
+  source: "https://github.com/vprashar2929/skillsmith"
 ---
 
 # Council

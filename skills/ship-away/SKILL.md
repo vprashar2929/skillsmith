@@ -1,6 +1,9 @@
 ---
 name: ship-away
 description: Trigger this if the user says "ship away".
+metadata:
+  maintainer: "Vibhu Prashar"
+  source: "https://github.com/vprashar2929/skillsmith"
 ---
 
 # Ship away

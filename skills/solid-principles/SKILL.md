@@ -1,6 +1,9 @@
 ---
 name: solid-principles
 description: Use SOLID principles when making a code change or reviewing a diff.
+metadata:
+  maintainer: "Vibhu Prashar"
+  source: "https://github.com/vprashar2929/skillsmith"
 ---
 
 # SOLID principles

@@ -1,6 +1,9 @@
 ---
 name: pr-note
 description: Use when posting a GitHub comment, review, or reply on the user's behalf.
+metadata:
+  maintainer: "Vibhu Prashar"
+  source: "https://github.com/vprashar2929/skillsmith"
 ---
 
 # PR note

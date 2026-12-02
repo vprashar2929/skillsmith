@@ -1,6 +1,9 @@
 ---
 name: open-pr
 description: Open a pull request. Use when the user asks to open, file, or create a PR.
+metadata:
+  maintainer: "Vibhu Prashar"
+  source: "https://github.com/vprashar2929/skillsmith"
 ---
 
 # Open PR

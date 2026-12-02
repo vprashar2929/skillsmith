@@ -1,6 +1,9 @@
 ---
 name: leave-ready
 description: Trigger this if the user says "leave ready".
+metadata:
+  maintainer: "Vibhu Prashar"
+  source: "https://github.com/vprashar2929/skillsmith"
 ---
 
 # Leave ready
